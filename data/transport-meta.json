@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T10:46:16.796Z",
-  "serviceDay": "2026-12-04",
+  "updatedAt": "2026-12-05T02:59:58.866Z",
+  "serviceDay": "2026-12-05",
   "serviceDayCutoffHKT": "06:00",
   "operatorStatus": {
     "kmb": {
@@ -35,7 +35,7 @@
     },
     "citybus": {
       "routeNumbers": 409,
-      "stations": 2284
+      "stations": 2285
     },
     "nlb": {
       "routeNumbers": 39,
@@ -43,12 +43,12 @@
     },
     "gmb": {
       "routeNumbers": 575,
-      "stations": 4292
+      "stations": 4294
     }
   },
   "datasets": {
     "kmb-route.json": {
-      "records": 1573,
+      "records": 1574,
       "routeNumbers": 771,
       "stations": 0,
       "source": "https://data.etabus.gov.hk/v1/transport/kmb/route/",
@@ -118,8 +118,8 @@
       "stale": false
     },
     "stop-search-index.json": {
-      "records": 7801,
-      "stations": 7801,
+      "records": 7805,
+      "stations": 7805,
       "source": "https://static.data.gov.hk/td/pt-headway-tc/gtfs.zip",
       "required": false,
       "available": true,
@@ -127,8 +127,8 @@
       "stale": false
     },
     "route-fares.json": {
-      "records": 64604,
-      "routeNumbers": 2332,
+      "records": 64662,
+      "routeNumbers": 2334,
       "source": "https://static.data.gov.hk/td/pt-headway-tc/gtfs.zip",
       "required": false,
       "available": true,
@@ -136,8 +136,8 @@
       "stale": false
     },
     "route-timetables.json": {
-      "records": 69889,
-      "routeNumbers": 2332,
+      "records": 70002,
+      "routeNumbers": 2334,
       "source": "https://static.data.gov.hk/td/pt-headway-tc/gtfs.zip",
       "required": false,
       "available": true,
