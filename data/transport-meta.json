@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T07:14:40.228Z",
-  "serviceDay": "2026-12-08",
+  "updatedAt": "2026-12-09T06:01:49.128Z",
+  "serviceDay": "2026-12-09",
   "serviceDayCutoffHKT": "06:00",
   "operatorStatus": {
     "kmb": {
@@ -136,7 +136,7 @@
       "stale": false
     },
     "route-timetables.json": {
-      "records": 70002,
+      "records": 70003,
       "routeNumbers": 2334,
       "source": "https://static.data.gov.hk/td/pt-headway-tc/gtfs.zip",
       "required": false,
