@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T11:23:48.028Z",
-  "serviceDay": "2026-12-12",
+  "updatedAt": "2026-12-13T09:14:53.573Z",
+  "serviceDay": "2026-12-13",
   "serviceDayCutoffHKT": "06:00",
   "operatorStatus": {
     "kmb": {
@@ -31,7 +31,7 @@
   "loadedCounts": {
     "kmb": {
       "routeNumbers": 777,
-      "stations": 6757
+      "stations": 6758
     },
     "citybus": {
       "routeNumbers": 409,
@@ -58,9 +58,9 @@
       "stale": false
     },
     "kmb-stop.json": {
-      "records": 6757,
+      "records": 6758,
       "routeNumbers": 0,
-      "stations": 6757,
+      "stations": 6758,
       "source": "https://data.etabus.gov.hk/v1/transport/kmb/stop",
       "required": true,
       "available": true,
