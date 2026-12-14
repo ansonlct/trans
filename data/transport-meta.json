@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T09:14:53.573Z",
-  "serviceDay": "2026-12-13",
+  "updatedAt": "2026-12-14T09:38:49.746Z",
+  "serviceDay": "2026-12-14",
   "serviceDayCutoffHKT": "06:00",
   "operatorStatus": {
     "kmb": {
@@ -48,7 +48,7 @@
   },
   "datasets": {
     "kmb-route.json": {
-      "records": 1587,
+      "records": 1586,
       "routeNumbers": 777,
       "stations": 0,
       "source": "https://data.etabus.gov.hk/v1/transport/kmb/route/",
