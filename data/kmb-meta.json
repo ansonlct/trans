@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-14T09:38:49.746Z",
+  "updatedAt": "2026-12-15T15:36:05.441Z",
   "records": {
-    "kmb-route.json": 1586,
-    "kmb-stop.json": 6758
+    "kmb-route.json": 1574,
+    "kmb-stop.json": 6747
   },
   "routeStopStrategy": "lazy-per-route"
 }
