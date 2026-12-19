@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T00:49:54.634Z",
-  "serviceDay": "2026-12-19",
+  "updatedAt": "2026-12-19T23:57:50.800Z",
+  "serviceDay": "2026-12-20",
   "serviceDayCutoffHKT": "06:00",
   "operatorStatus": {
     "kmb": {
@@ -42,7 +42,7 @@
       "stations": 228
     },
     "gmb": {
-      "routeNumbers": 575,
+      "routeNumbers": 576,
       "stations": 4294
     }
   },
@@ -108,8 +108,8 @@
       "stale": false
     },
     "gmb-route-NT.json": {
-      "records": 332,
-      "routeNumbers": 333,
+      "records": 333,
+      "routeNumbers": 334,
       "stations": 0,
       "source": "https://data.etagmb.gov.hk/route/NT",
       "required": true,
